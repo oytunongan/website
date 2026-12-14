@@ -1,0 +1,20 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+    <!-- Homepage / About -->
+    <url>
+        <loc>https://www.rexfortlabs.com/</loc>
+    </url>
+
+    <!-- Labs page -->
+    <url>
+        <loc>https://www.rexfortlabs.com/labs.html</loc>
+    </url>
+
+    <!-- Contact page -->
+    <url>
+        <loc>https://www.rexfortlabs.com/contact.html</loc>
+    </url>
+
+</urlset>
