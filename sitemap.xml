@@ -16,4 +16,33 @@
         <loc>https://www.rexfortlabs.com/contact.html</loc>
     </url>
 
+    <!-- Applications -->
+    <url>
+        <loc>https://www.rexfortlabs.com/finance.html</loc>
+    </url>
+
+    <url>
+        <loc>https://www.rexfortlabs.com/montecarlo.html</loc>
+    </url>
+
+    <url>
+        <loc>https://www.rexfortlabs.com/schedule.html</loc>
+    </url>
+
+    <url>
+        <loc>https://www.rexfortlabs.com/om.html</loc>
+    </url>
+
+    <url>
+        <loc>https://www.rexfortlabs.com/eq.html</loc>
+    </url>
+
+    <url>
+        <loc>https://www.rexfortlabs.com/iso.html</loc>
+    </url>
+
+    <url>
+        <loc>https://www.rexfortlabs.com/bot.html</loc>
+    </url>
+
 </urlset>
